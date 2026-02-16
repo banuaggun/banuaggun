@@ -4,6 +4,9 @@
 
 >_I am a Ui/Ux Designer and Frontend Developer who loves coding and delivering outstanding design solutions. My main area of expertise is user interface design and developing responsive front-end web applications. When I'm not coding, I'm working on a new interface design project. So if I haven't committed on GitHub that day, I'm probably designing._
 
+<!--
+>Check out my portfolio: [portfolio-banuaggun.vercel.app](https://portfolio-banuaggun.vercel.app) 
+-->
 
 <h4>Tools & Technologies I Use</h4>
 
@@ -38,14 +41,14 @@
   <a target="_blank" href="https://dribbble.com/banuaggun">
     <img height="70" src="https://cdn3.iconfinder.com/data/icons/social-media-2169/24/social_media_social_media_logo_dribbble-128.png"/>
   </a>
- 
-</p>
-
-<!--
-
  <a target="_blank" href="https://portfolio-banuaggun.vercel.app/">
     <img height="80" src="https://avatars.githubusercontent.com/u/37499235?s=400&u=9a081990967160856499f9207d6636ca9a2776bd&v=4" />
-  </a>
+  </a> 
+</p>
+
+
+ 
+  <!--
 - :seedling: I want to collaborate on a frontend project with its design
 - 📫 How to reach me [links](https://linktr.ee/banuaggun)
 -->
