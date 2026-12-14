@@ -1,12 +1,33 @@
-<div> 👋 Hi, I’m  <b><i>Banu AĞGÜN</i></b> </div>
+<div align="center"> 
+ <h1>Hi there, I'm Banu AĞGÜN 👋</h1>
+  <h3>UI/UX Designer & Frontend Developer</h3>
+  <p>
+    <i>Sculpting digital experiences through intentional design and refined code.</i>
+  </p>  
+</div>
 
-<h4>About Me</h4>
+---
 
->_I am a Ui/Ux Designer and Frontend Developer who loves coding and delivering outstanding design solutions. My main area of expertise is user interface design and developing responsive front-end web applications. When I'm not coding, I'm working on a new interface design project. So if I haven't committed on GitHub that day, I'm probably designing._
+### ✨ About Me
 
-<!--
->Check out my portfolio: [portfolio-banuaggun.vercel.app](https://portfolio-banuaggun.vercel.app) 
--->
+> I am a **UI/UX Designer & Frontend Developer** who bridges the gap between aesthetic interface design and responsive web engineering. I turn sophisticated logic into seamless, accessible user journeys—from wireframing and design systems in **Figma** to clean, component-based code in **React**, **Vue**, and **TypeScript**.  
+> 
+> 💡 *If I haven't committed code on GitHub today, I'm probably crafting a new interface or user flow in Figma!*
+
+--- 
+
+<br/> 
+
+### 🚀 Featured Work (Design → Code)
+
+| Project | Description | Tech & Design Stack | Live & Links |
+| :--- | :--- | :--- | :--- |
+| **🌱 Tree Foundation** | Interactive environmental platform with dynamic impact calculations, validated planting flow, and printable PDF certificates. | `Figma` `React` `Plain CSS` `Session Storage` | [Live Demo](https://landing-page-khaki-five-41.vercel.app/) <br/> [Behance](https://www.behance.net/gallery/252660503/Tree-Foundation-Environmental-Platform) <br/> [Code](https://github.com/banuaggun/landing-page) |
+| **💱 Currency Converter Flow** | Real-time currency conversion app with clean financial UI and responsive state handling. | `TypeScript` `Frontend API` `CSS` | [Live Demo](https://currency-converter-flow.vercel.app/) <br/> [Code](https://github.com/banuaggun/currency-converter-flow) |
+| **🧾 Invoice App** | Dynamic invoice management interface with form validation and interactive status filtering. | `React` `JavaScript` `UI Design` | [Live Demo](https://invoice-app-react-amber.vercel.app/) <br/> [Code](https://github.com/banuaggun/invoice-app-react) |
+| **📝 Note Nest** | Clean, distraction-free note-taking workspace built with reusable components. | `Vue.js` `UI/UX` `Responsive CSS` | [Live Demo](https://note-nest-vue.vercel.app/) <br/> [Code](https://github.com/banuaggun/note-nest-vue) |
+
+---
 
 <h4>Tools & Technologies I Use</h4>
 
@@ -23,12 +44,18 @@
 <img height="70" src="https://cdn0.iconfinder.com/data/icons/logos-brands-in-colors/128/react_color-128.png"/>
 <img height="70" src="https://cdn4.iconfinder.com/data/icons/logos-and-brands/512/367_Vuejs_logo-512.png"/>
 </p>
-<!--
-<div align="center">
-<img src="https://github-readme-stats.vercel.app/api/top-langs?username=banuaggun&layout=compact"/>
-</div>
--->
-<br/>
+
+<br/> 
+
+--- 
+
+### 🎯 Current Focus
+- Designing end-to-end **UI/UX Case Studies** and scalable **Design Systems** in Figma.
+- Building interactive, data-driven web applications with **React, Vue, and TypeScript**.
+- Open to **Frontend Developer**, **UI/UX Designer**, and **Product Design** opportunities in Ankara or Remote.
+
+---
+
 <h4>Links You Can reach Me</h4>
 
 <p align="center">
@@ -47,16 +74,3 @@
 </p>
 
 
- 
-  <!--
-- :seedling: I want to collaborate on a frontend project with its design
-- 📫 How to reach me [links](https://linktr.ee/banuaggun)
--->
-<!---
-banuaggun/banuaggun is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
-
-<!---
-- 🌱 I’m currently learning ...
---->
